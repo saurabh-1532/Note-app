@@ -1,0 +1,514 @@
+@import "tailwindcss";
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 1px solid;
+}
+body{
+    background-color: #FFF2Eb;
+}
+
+div{
+    border: none;
+   
+}
+.navbar{
+    border: none;
+    z-index: 999;
+    height: 17vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    width: 100vw;
+    background-color:#f55e23;
+    
+}
+nav{
+    border: none;
+    height: 3.3rem;
+    width: 86%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 10px; 
+    margin-right:8px ;
+}
+nav .logo{
+    color: white;
+    border: none;
+}
+.navbar .logo img{
+    height: 4.9rem;
+    
+}
+nav ul{
+    border: none;
+    display: flex;
+    padding: 10px;
+    color: white;
+    gap: 2rem;
+    font-size: 20px;
+    
+}
+nav ul li{
+    border: none;
+    list-style: none;
+}
+nav .Li{
+    text-decoration: none;
+    border: none;
+}
+nav .btn{
+    padding: 2px;
+    display: flex;
+    gap: 0.5rem;
+    margin-right: 10px;
+}
+nav button{
+    padding: 10px 20px;
+    font-size: 17px;
+    border-radius: 10px;
+    border: none;
+}
+nav .logout{
+    background-color: rgb(139, 13, 139);
+    color:white;
+}
+nav .auth{
+    display: none;  
+}
+nav  i{
+    color: white;
+    font-size: 30px;
+    display: none;
+    border: none;
+    z-index: 999;
+    border: none;
+}
+.login .input{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 5%;
+    border: none;
+     border: none;
+}
+.login .form {
+    margin-top: 10%;
+}
+.login .link{
+    border: none;
+    font-size: 20px;
+}
+
+.login p{
+    border: none;
+}
+.login form{
+    border: none;
+}
+.login .input input{
+    font-size: 1.1rem;
+    width: 30vw;
+    border-bottom: 1px solid;
+    border-radius: 5px;
+    padding: 4px;
+     border: 1px solid black;
+     border: none;
+      border: none;
+}
+.login h1{
+    border: none;
+}
+.login .input button{
+    color: white;
+    padding: 5px 40px;
+    border-radius: 5px;
+    border: none;
+   
+}
+.signup{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     border: none;
+     margin-bottom: 5%;
+}
+.signup p {
+    border :none;
+}
+.signup h1{
+    border: none;
+}
+.signup .sl{
+    border: none;
+}
+.signup .signupForm{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    border-radius: 10px;
+     border: none;
+     margin-top: 13%;
+}
+.signup .signupForm input{
+    font-size: 20px;
+    padding: 4px;
+     border: none;
+
+}
+.signupForm form{
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+     border: none;
+}
+.signupForm button{
+    padding: 5px 40px;
+    border-radius: 4px;
+     border: none;
+}
+.home div{
+    border: none;
+}
+.home{
+    margin-top: 14%;
+    border: none;
+}
+span{
+    border: none;
+}
+.home .left{
+    border: none;
+}
+img{
+    border: none;
+}
+.home .right{
+     border: none;
+     margin-top: -19%;
+}
+.text{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border: none;
+    
+}
+.text h1{
+    font-size: 3.3rem;
+    font-weight: 600;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 3.4rem;
+     border: none;
+}
+.text p{
+    font-size: 20px;
+    line-height: 1.4;
+     border: none;
+}
+.text button{
+    padding: 7px 27px;
+    font-size: 1.5rem;
+    font-weight: 400;
+    font-family: sans-serif;
+    color: white;
+    border-radius: 5px;
+     border: none;
+}
+.note{
+    padding: 32px;
+    width: 100vw;
+    position: relative;
+     border: none;
+}
+.note .add{
+    position: fixed;
+    right: 12px;
+    bottom: 15%;
+    color: white;
+    background-color: rgb(87, 207, 17);
+    padding: 5px 12px;
+    border-radius: 100%;
+     border: none;
+}
+.note .add i{
+    font-size: 30px;
+     border: none;
+}
+.cardContainer{
+    margin-top: 10%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+     border: none;
+    
+}
+.card{
+    padding: 5px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: space-between;
+     border: none;
+     box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
+}
+.Li:hover{
+    color: black;
+}
+.card div{
+    border: none;
+}
+i{
+    border: none;
+}
+.card h1{
+    font-size: 1.5rem;
+    line-height: 24px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     border: none;
+}
+.card p{
+    font-size: 12px;
+     border: none;
+}
+.card .btn{
+    display: flex;
+    justify-content: end;
+    
+}
+.card button{
+    padding: 0px 20px;
+    background-color: rgb(211, 57, 57);
+    border-radius: 4px;
+    font-size: large;
+    font-weight: 600;
+    color:white;
+     border: none;
+}
+.create{
+    border: none;
+}
+.create .form{
+    padding:0% 5% ;
+    border: none;
+    margin-top: 10%;
+   
+   
+}
+.form div{
+     border:none;
+}
+.create form{
+    display: flex;
+    flex-direction: column;
+    background-color: lightyellow;
+    padding: 6px;
+    border-radius: 4px;
+    gap: 10px;
+    border: none;
+}
+.create form input{
+    width: 100%;
+    font-size: 1.5rem;
+    padding: 4px;
+    border:1px solid rgb(155, 56, 20);
+    border-radius: 4px;
+
+}
+.create form textarea{
+    max-height:250px;
+    width: 100%;
+    padding: 4px;
+    border: none;
+    border-radius: 4px;
+    border:1px solid rgb(155, 56, 20);
+}
+.create form button{
+    padding: 4px 30px;
+    border-radius: 4px;
+}
+label{
+    border: none;
+    font-size: 17px;
+    margin-right: 10px;
+    font-weight: 500;
+}
+.select{
+    border: none;
+    border: 1px solid green;
+    border-radius: 5px;
+}
+.Note{
+   
+    padding: 5%;
+}
+ .arrow{
+    border: none;
+    font-size: 2rem;
+    padding: 4px;
+    background-color: rgb(145, 145, 107);
+    border-radius: 100%;
+    
+}
+.Note{
+    background-color: #98A1Bc;
+
+}
+.noteContainer{
+    min-height: 90vh;
+    padding: 5px;
+    border-radius: 4px;
+    margin-top: 5%;
+    background-color: #FFF8E7;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.title{
+    border-bottom: 2px solid grey;
+    padding-bottom: 5px;
+}
+.title h1{
+     border: none;
+     line-height: 2rem;
+     font-size: 2rem;
+     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.content{
+    font-size: large;
+}
+.content p{
+    line-height: 1.5rem;
+    border: none;
+}
+ .message {
+    margin-top: 10%;
+ }
+ .message h1{
+    border: none;
+    font-size: 2rem;
+ }
+ .star{
+    border:none;
+ }
+
+@media (max-width: 768px){
+  nav ul{
+    flex-direction: column;
+    position: absolute;
+    z-index: 999;
+    top: 0px;
+    gap: 10px;
+    width: 100%;
+    left: 0%;
+    height: 240px;
+    background-color: rgb(22, 65, 158);
+    text-align: center;
+    padding: 20px;
+    border-radius: 0px 0px 30px 0px;
+    font-size: 20px;
+    transition: 0.6s ease;
+    color: white;
+   
+}
+
+nav .auth{
+    display: block;
+}
+ nav i{
+    display: block;
+ }
+ nav button{
+    display: none;
+ }
+ .signup{
+    margin-top: 15%;
+ }
+ .login{
+    margin-top: 15%;
+ }
+ .login .input input{
+    width: 66vw;
+ }
+ .login form{
+    height: 50%;
+ }
+ .login p{
+    padding: 2px;
+ }
+ .form{
+    height: 80%;
+ }
+ .signupForm{
+    width: 85%;
+ }
+ .home{
+    padding-top: 40px;
+    margin-top: 38%;
+ }
+ .left{
+    margin-bottom: 100px;
+ }
+ .left p{
+    font-size: 15px;
+ }
+ .create{
+    margin-top: 17%;
+ }
+ .noteContainer{
+    margin-top: 15%;
+ }
+}
+@media (max-width: 320px){
+  .login .form {
+    margin-top: 35%;
+}
+.login{
+    margin-bottom: 10%;
+}
+.signup{
+    margin-bottom: 20%;
+}
+.signup .signupForm{
+    margin-top: 32%;
+    
+}
+  .left{
+    margin-bottom: 50px;
+   
+  }
+  .card{
+    width: 100%;
+  }
+  .cardContainer{
+    margin-top: 36%;
+  }
+  .create{
+    margin-top: 39%;
+    margin-bottom: 10px;
+  }
+   .noteContainer{
+    margin-top: 38%;
+ }
+ .message{
+    margin-top: 40%;
+    
+ }
+  .message h1{
+    font-size: 1rem;
+ }
+
+    
+}
+
+
+
